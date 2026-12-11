@@ -197,6 +197,7 @@ Refer to the `README.md` inside each OS directory for supported parameters.
 | [Debian 13](debian/README.md)         | Beta               | x86_64 / aarch64  | >= 3.2           |
 | [DGX OS 5](dgxos5/README.md)          | Beta               | x86_64            | >= 3.0           |
 | [DGX OS 7](dgxos7/README.md)          | Beta               | x86_64            | >= 3.0           |
+| [DGX OS 8](dgxos8/README.md)          | Beta               | x86_64            | >= 3.0           |
 | [Fedora Server 41](fedora-server/README.md)         | Beta               | x86_64 / aarch64  | >= 3.2           |
 | [Fedora Server 42](fedora-server/README.md)         | Beta               | x86_64 / aarch64  | >= 3.2           |
 | [OL8](ol8/README.md)               | Alpha              | x86_64            | >= 3.5           |
